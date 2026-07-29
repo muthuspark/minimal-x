@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiet X</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark" aria-hidden="true">q</div>
+        <div>
+          <p class="eyebrow">YOUR READING SPACE</p>
+          <h1>Quiet X</h1>
+        </div>
+        <label class="switch" aria-label="Enable Quiet X">
+          <input id="enabled" type="checkbox" />
+          <span></span>
+        </label>
+      </header>
+
+      <p class="intro">Keep the conversation. Lower the volume.</p>
+
+      <section aria-labelledby="feed-title">
+        <div class="section-title"><h2 id="feed-title">Feed rhythm</h2></div>
+        <div class="segmented" role="group" aria-label="Feed density">
+          <button data-density="compact" type="button">Compact</button>
+          <button data-density="airy" type="button">Airy</button>
+        </div>
+      </section>
+
+      <section aria-labelledby="remove-title">
+        <div class="section-title"><h2 id="remove-title">Put away</h2><span>reversible</span></div>
+        <label class="setting"><span><strong>Trends</strong><small>the live chatter rail</small></span><input id="hideTrends" type="checkbox" /></label>
+        <label class="setting"><span><strong>Suggestions</strong><small>accounts and follow prompts</small></span><input id="hideSuggestions" type="checkbox" /></label>
+        <label class="setting"><span><strong>Engagement counts</strong><small>appear when you hover</small></span><input id="hideMetrics" type="checkbox" /></label>
+      </section>
+
+      <section class="last" aria-labelledby="tone-title">
+        <div class="section-title"><h2 id="tone-title">Tone</h2></div>
+        <label class="setting"><span><strong>Soften media</strong><small>reduce image intensity</small></span><input id="softenMedia" type="checkbox" /></label>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
