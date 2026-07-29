@@ -66,6 +66,15 @@ html[data-quiet-x="on"] [data-testid="primaryColumn"] form:has([data-testid="twe
   display: none !important;
 }
 
+html[data-quiet-x="on"] [data-testid="tweetTextarea_0_label"] {
+  display: none !important;
+}
+
+html[data-quiet-x="on"] [data-testid="tweetButtonInline"],
+html[data-quiet-x="on"] [data-testid="ScrollSnap-List"] {
+  display: none !important;
+}
+
 html[data-quiet-x="on"] [data-testid="SideNav"] a,
 html[data-quiet-x="on"] [data-testid="SideNav"] svg,
 html[data-quiet-x="on"] [role="tablist"] [role="tab"] {
@@ -125,6 +134,14 @@ html[data-quiet-x="on"] [data-testid="sidebarColumn"] input {
 }
 
 html[data-quiet-x="on"] [data-testid="SearchBox_Search_Input"] {
+  display: none !important;
+}
+
+html[data-quiet-x="on"] form[aria-label="Search"] {
+  display: none !important;
+}
+
+html[data-quiet-x="on"] .DraftEditor-root {
   display: none !important;
 }
 
