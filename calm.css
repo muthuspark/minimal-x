@@ -5,3 +5,20 @@
 #react-root * {
   font-family: "Libertinus Serif", Georgia, serif !important;
 }
+
+[data-testid^="UserAvatar-Container"] {
+  opacity: 0 !important;
+}
+
+/* Keep post actions available without letting their metrics dominate the feed. */
+article [role="group"][aria-label] {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease-out;
+}
+
+article:hover [role="group"][aria-label],
+article:focus-within [role="group"][aria-label] {
+  opacity: 1;
+  pointer-events: auto;
+}
