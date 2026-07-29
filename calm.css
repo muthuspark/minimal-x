@@ -1,9 +1,9 @@
-@import url("https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap");
 
-/* The sole active Quiet X customization: a reading-oriented serif typeface. */
+/* The sole active Quiet X customization: a clear, humanist sans-serif typeface. */
 #react-root,
 #react-root * {
-  font-family: "Libertinus Serif", Georgia, serif !important;
+  font-family: "Barlow", ui-sans-serif, system-ui, sans-serif !important;
 }
 
 [data-testid^="UserAvatar-Container"] {
