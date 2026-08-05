@@ -1,9 +1,39 @@
-@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap");
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("font/iAWriterQuattroSRegular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 
-/* The sole active Quiet X customization: a clear, humanist sans-serif typeface. */
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("font/iAWriterQuattroSItalic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("font/iAWriterQuattroSBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "iA Writer Quattro S";
+  src: url("font/iAWriterQuattroSBoldItalic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Use the bundled reading typeface throughout X. */
 #react-root,
 #react-root * {
-  font-family: "Barlow", ui-sans-serif, system-ui, sans-serif !important;
+  font-family: "iA Writer Quattro S", ui-sans-serif, system-ui, sans-serif !important;
 }
 
 [data-testid^="UserAvatar-Container"] {

@@ -8,6 +8,12 @@
     "default_title": "Quiet X",
     "default_popup": "popup.html"
   },
+  "web_accessible_resources": [
+    {
+      "resources": ["font/*.ttf"],
+      "matches": ["https://x.com/*", "https://twitter.com/*"]
+    }
+  ],
   "content_scripts": [
     {
       "matches": ["https://x.com/*", "https://twitter.com/*"],
